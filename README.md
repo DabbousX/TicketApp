@@ -1,6 +1,6 @@
 # Ticket App
 
-This is a small backend the lets buyers claim seats, and an accompanying demostration that with 100 users attempting to claim the same seat only one buyer will be able to claim it.
+This is a small backend that lets buyers claim seats, and an accompanying demonstration that with 100 users attempting to claim the same seat only one buyer will be able to claim it.
 
 ## The problem
 
@@ -30,7 +30,7 @@ I have ran the test 5 times, every time only 1 user was able to claim the seat a
 
 - `seats.py`: the real 'claim_seat': a conditional write to DynamoDB that raises SeatAlreadyTaken or SeatNotFound
 
-- `seed.py`: Resets all buyers
+- `seed.py`: Resets all seats
 
 - `stampede_real.py`: Testing race condition protection against DynamoDB with 100 buyers
 

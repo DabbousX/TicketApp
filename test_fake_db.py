@@ -3,7 +3,9 @@ from concurrent.futures import ThreadPoolExecutor
 
 import pytest
 
-from fake_db import FakeSeatDB, SeatAlreadyTaken, SeatNotFound
+from fake_db import FakeSeatDB
+from errors import SeatAlreadyTaken, SeatNotFound
+
 
 
 # A free seat can be claimed, and the buyer becomes its owner

@@ -1,12 +1,7 @@
 import threading
 import time
 
-
-class SeatAlreadyTaken(Exception):
-    pass
-
-class SeatNotFound(Exception):
-    pass
+from errors import SeatAlreadyTaken, SeatNotFound
 
 class FakeSeatDB:
     def __init__(self, seat_ids):

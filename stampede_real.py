@@ -1,6 +1,6 @@
 from concurrent.futures import ThreadPoolExecutor
 
-from fake_db import SeatAlreadyTaken
+from errors import SeatAlreadyTaken
 from seats import claim_seat
 
 SEAT_ID = "A1"

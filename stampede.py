@@ -1,6 +1,7 @@
 from concurrent.futures import ThreadPoolExecutor
 
-from fake_db import FakeSeatDB, SeatAlreadyTaken
+from errors import SeatAlreadyTaken
+from fake_db import FakeSeatDB
 
 db = FakeSeatDB(["A1", "A2"])
 

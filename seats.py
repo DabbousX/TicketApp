@@ -1,7 +1,7 @@
 import boto3
 from botocore.exceptions import ClientError
 
-from fake_db import SeatAlreadyTaken, SeatNotFound
+from errors import SeatAlreadyTaken, SeatNotFound
 
 
 TABLE_NAME = "seats"
